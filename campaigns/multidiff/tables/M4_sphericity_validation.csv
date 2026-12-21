@@ -1,0 +1,72 @@
+item,key,value
+correlation,spearman,0.8415
+correlation,pearson,0.8629
+correlation,spearman_pt_8_11,0.7352
+correlation,spearman_pt_15up,0.881
+correlation,spearman_lowPU,0.8421
+correlation,spearman_highPU,0.841
+correlation,recoil_variant_spearman,0.6979
+correlation,true_vs_pt,-0.4083
+correlation,proxy_vs_pt,-0.4407
+correlation,true_vs_ndof,0.2797
+correlation,proxy_vs_ndof,0.3279
+correlation,trueexc_vs_pt,-0.1269
+correlation,recoil_vs_pt,-0.0995
+correlation,recoil_vs_ndof,0.431
+correlation,spearman_vs_dz_window_truth,0.8594
+correlation,truth_puppi_vs_truth_dz,0.8896
+correlation,upsilon_as_one_object_spearman,0.8621
+correlation,upsilon_as_one_object_true_vs_pt,-0.3436
+correlation,upsilon_as_one_object_proxy_vs_pt,-0.2936
+correlation,recoil_true_vs_ndof,0.2986
+boundary,true S_T 0.55 -> proxy,0.532
+boundary_recoil_variant,true(excl. muons) S_T 0.55 -> recoil proxy,0.524
+boundary,true S_T 0.7 -> proxy,0.6915
+boundary_recoil_variant,true(excl. muons) S_T 0.7 -> recoil proxy,0.6926
+boundary,true S_T 0.85 -> proxy,0.8475
+boundary_recoil_variant,true(excl. muons) S_T 0.85 -> recoil proxy,0.8491
+true_fraction,S1 (<0.55),0.2393
+migration P(proxy class | true class),true S1 (<0.55) -> proxy S1 (<0.55),0.7957
+migration P(proxy class | true class),true S1 (<0.55) -> proxy S2 (0.55-0.70),0.1789
+migration P(proxy class | true class),true S1 (<0.55) -> proxy S3 (0.70-0.85),0.0212
+migration P(proxy class | true class),true S1 (<0.55) -> proxy S4 (>0.85),0.0042
+true_fraction,S2 (0.55-0.70),0.2647
+migration P(proxy class | true class),true S2 (0.55-0.70) -> proxy S1 (<0.55),0.1521
+migration P(proxy class | true class),true S2 (0.55-0.70) -> proxy S2 (0.55-0.70),0.5764
+migration P(proxy class | true class),true S2 (0.55-0.70) -> proxy S3 (0.70-0.85),0.2527
+migration P(proxy class | true class),true S2 (0.55-0.70) -> proxy S4 (>0.85),0.0188
+true_fraction,S3 (0.70-0.85),0.3266
+migration P(proxy class | true class),true S3 (0.70-0.85) -> proxy S1 (<0.55),0.0236
+migration P(proxy class | true class),true S3 (0.70-0.85) -> proxy S2 (0.55-0.70),0.1912
+migration P(proxy class | true class),true S3 (0.70-0.85) -> proxy S3 (0.70-0.85),0.5877
+migration P(proxy class | true class),true S3 (0.70-0.85) -> proxy S4 (>0.85),0.1976
+true_fraction,S4 (>0.85),0.1694
+migration P(proxy class | true class),true S4 (>0.85) -> proxy S1 (<0.55),0.0056
+migration P(proxy class | true class),true S4 (>0.85) -> proxy S2 (0.55-0.70),0.0405
+migration P(proxy class | true class),true S4 (>0.85) -> proxy S3 (0.70-0.85),0.3701
+migration P(proxy class | true class),true S4 (>0.85) -> proxy S4 (>0.85),0.5839
+boundary_upsilon_as_one_object,true S_T 0.55 -> proxy,0.5372
+boundary_upsilon_as_one_object,true S_T 0.7 -> proxy,0.7002
+boundary_upsilon_as_one_object,true S_T 0.85 -> proxy,0.8534
+upsilon_as_one_object purity P(true class | proxy class),S1 (<0.55),0.8258
+upsilon_as_one_object true fraction,S1 (<0.55),0.3974
+upsilon_as_one_object purity P(true class | proxy class),S2 (0.55-0.70),0.5557
+upsilon_as_one_object true fraction,S2 (0.55-0.70),0.2828
+upsilon_as_one_object purity P(true class | proxy class),S3 (0.70-0.85),0.5557
+upsilon_as_one_object true fraction,S3 (0.70-0.85),0.233
+upsilon_as_one_object purity P(true class | proxy class),S4 (>0.85),0.5335
+upsilon_as_one_object true fraction,S4 (>0.85),0.0867
+purity P(true class | proxy class),S1 (<0.55),0.7957
+mean true S_T in proxy class,S1 (<0.55),0.4411
+purity P(true class | proxy class),S2 (0.55-0.70),0.5764
+mean true S_T in proxy class,S2 (0.55-0.70),0.6422
+purity P(true class | proxy class),S3 (0.70-0.85),0.5877
+mean true S_T in proxy class,S3 (0.70-0.85),0.7673
+purity P(true class | proxy class),S4 (>0.85),0.5839
+mean true S_T in proxy class,S4 (>0.85),0.8549
+jet class fraction,J0 no jet,0.6114
+jet class mean true S_T,J0 no jet,0.7041
+jet class fraction,JA away jet,0.3132
+jet class mean true S_T,JA away jet,0.5923
+jet class fraction,JO other jet,0.0754
+jet class mean true S_T,JO other jet,0.7287

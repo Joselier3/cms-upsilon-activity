@@ -1,0 +1,142 @@
+[
+ {
+  "id": "quarkonia-01",
+  "campaign": "quarkonia",
+  "title": "Upsilon(2S)/Upsilon(1S) and Upsilon(3S)/Upsilon(1S) fall steeply with same-vertex track activity at 13 TeV",
+  "claim": "In 13 TeV pp collisions at |y|<1.2 and pT>8 GeV, the Y(2S)/Y(1S) and Y(3S)/Y(1S) dimuon yield ratios decrease monotonically with the track multiplicity of the production vertex (PV_ndof), by 26% and 43% respectively between PV_ndof~20 and ~165, and the decrease fades with pT, almost vanishing above 26 GeV.",
+  "evidence": "MuOnia_Run2016G+H, 38/38 files, 73.4M events read (72.5M validated), HLT_Dimuon8_Upsilon_Barrel, soft-ID muons, |dz|<0.1 cm: 14.7M dimuons, 4.80M fitted Y(1S). Candle: m(1S)=9.4495 GeV (-0.12% scale), core sigma 62 MeV, inclusive r21=0.3535+-0.0004, r31=0.2163+-0.0004 (chi2/ndf 1393/249: sub-percent shape mismodelling at this statistics). 16 PV_ndof bins, simultaneous 3-peak fits: r21 0.4092+-0.0016 -> 0.3037+-0.0022 (last/first 0.742+-0.006), r31 0.2829+-0.0013 -> 0.1622+-0.0018 (0.573+-0.007), 3S/2S 0.691 -> 0.534. Linear-slope z = -64 and -84 (statistical; trend is convex, so linear chi2 is poor). Mean PV_ndof per state 74.2 / 71.3 / 69.1. 11 variations (cubic background, free signal shape, dz, no soft ID, sip3d, muon pT, Run G vs H, low vs high pileup): last/first stays in 0.734-0.754 (2S) and 0.567-0.590 (3S). pT bins (last/first over PV_ndof 32->136): 8-10 GeV 0.685/0.518; 10-13 0.730/0.561; 13-18 0.795/0.659; 18-26 0.884/0.769; >26 0.953+-0.012/0.900+-0.014. Same trend with HLT_Dimuon13_Upsilon at |y|<1.2 and 1.2<|y|<2.4. Control: vs PV_npvs (pileup) the ratio moves +4% in the opposite direction, explained by <pT> rising 14.1->15.2 GeV with luminosity; at fixed PV_ndof and pT the high/low pileup double ratio is 1.013+-0.005, 1.003+-0.004, 0.996+-0.005. Global significance: one pre-specified observable, trials factor ~1.",
+  "significance": 3,
+  "evidence_score": 4,
+  "novelty": "CMS published this effect at 7 TeV (JHEP 04 (2014) 103; JHEP 11 (2020) 001, from memory) with a similar size and the same fading at high pT. I do not know of a CMS mid-rapidity result at 13 TeV; LHCb and ALICE have forward-rapidity multiplicity-dependent quarkonium results at 13 TeV (uncertain on details). Activity axis here is PV_ndof, not an efficiency-corrected track count, so the x-axis is not directly comparable.",
+  "mundane_explanations": [
+   "pileup contamination of the activity proxy: excluded (PV_ndof uncorrelated with PV_npvs, r=-0.007; flat at fixed ndof)",
+   "pT migration: ratio rises with pT and <pT> is flat vs ndof, and the effect holds in pT bins",
+   "Y(2S)->Y(1S)pi+pi- feed-down adds tracks to ~8% of Y(1S): shifts mean ndof by <=0.3, observed 1S-2S difference is 2.8",
+   "fit-shape mismodelling: free-shape and cubic-background variations move the result by <1.5%",
+   "PV misassignment at low multiplicity: dz cut variations change nothing"
+  ],
+  "next_test": "Convert PV_ndof to an efficiency-corrected charged-particle multiplicity (needs simulation or AOD tracks) and repeat on 2017-2018 data; compare directly with the CMS 7 TeV curves in Ntrack/<Ntrack>.",
+  "artifacts": [
+   "campaigns/quarkonia/ups_ratio_vs_activity.png",
+   "campaigns/quarkonia/ups_candle.png",
+   "campaigns/quarkonia/analyse_ups.py",
+   "campaigns/quarkonia/upsfit.py",
+   "campaigns/quarkonia/ups_results.json"
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "quarkonia-02",
+  "campaign": "quarkonia",
+  "title": "Upsilon(3S) is more isolated than Upsilon(2S): a local-activity effect at fixed total multiplicity",
+  "claim": "At fixed PV_ndof and fixed pT, the Y(3S)/Y(2S) yield ratio is 4% lower when any charged particle from the vertex lies within dR<0.3 of either muon than when none does, and the deficit grows with the nearby charged pT; Y(2S)/Y(1S) shows almost no such effect.",
+  "evidence": "Same sample as quarkonia-01, 8<pT<28 GeV, 64 cells (8 PV_ndof x 8 pT bins), per-cell 3-peak fits, weighted mean of double ratios (iso>0 & <4 GeV) / (iso=0): Y(3S)/Y(2S) = 0.961+-0.004 (-9.9 sigma), Y(3S)/Y(1S) = 0.951+-0.003, Y(2S)/Y(1S) = 0.989+-0.003; cell-to-cell chi2/ndf 50/60. Dose-response for 3S/2S vs nearby charged pT sum 0-1, 1-2, 2-4, 4-8 GeV: 0.970+-0.005, 0.953+-0.006, 0.943+-0.008, 0.888+-0.020. Seen separately in pT 8-11.5 (0.957+-0.008), 11.5-18 (0.964+-0.006), 18-28 GeV (0.950+-0.008). Stable: 24 ndof bins 0.957, free signal shape 0.958, cubic background 0.958, Run G 0.958, Run H 0.958, low/high pileup 0.961/0.956, jets vetoed 0.959, tight dz+sip3d 0.961. Closure: 4 random half-splits give 0.992, 0.997, 0.999, 1.003 (+-0.004), odd/even event number 0.995. Trials: ~20 tests x 3 ratios examined in this family; global significance remains >8 sigma. Track-jet (pT>2) counts toward / transverse / away from the Upsilon at fixed ndof show no 3S/2S effect (0.991, 0.995, 0.993, +-0.007), so the effect is specific to the muon cones.",
+  "significance": 3,
+  "evidence_score": 4,
+  "novelty": "The CMS 7 TeV study (JHEP 11 (2020) 001, from memory, uncertain) examined tracks in cones around the Upsilon and I recall it reporting no clear local dependence; a 4% state-dependent isolation difference at fixed multiplicity would be new if it survives. Comover-type models predict a local effect that grows with the size of the state, but the near-absence of an effect in 2S/1S is not what a simple size ordering gives.",
+  "mundane_explanations": [
+   "residual multiplicity difference inside a ndof bin: unchanged with 24 bins (mean ndof difference 0.08)",
+   "decay geometry (opening angle scales with m/pT): P(iso>0) varies as pT^0.1, so the 3.3% 3S-2S mass difference gives <0.4%",
+   "feed-down pions (3S->2S pi pi is 1.5% of 2S, pions have pT<0.4 GeV and follow the Upsilon, not the muons): too small; 2S->1S pi pi would push 2S/1S down, which is the ratio that moves least",
+   "FSR photon conversions near the muon enhancing radiative tails: free-shape fit unchanged",
+   "unknown track-associated component under the Y(2S) peak: not excluded",
+   "PF isolation only counts charged candidates assigned to the PV; no simulation to check a state-dependent bias"
+  ],
+  "next_test": "Repeat with AOD/MiniAOD tracks: count charged particles in cones around the Upsilon momentum and around each muon separately versus dR, per state, and fit the 2S/1S, 3S/1S, 3S/2S profiles; an independent agent should also rerun the NanoAOD analysis on 2017-2018 MuOnia.",
+  "artifacts": [
+   "campaigns/quarkonia/ups_local_activity.png",
+   "campaigns/quarkonia/analyse_ups3.py",
+   "campaigns/quarkonia/analyse_ups2.py",
+   "campaigns/quarkonia/analyse_ups4.py",
+   "campaigns/quarkonia/ups3_results.json"
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "quarkonia-03",
+  "campaign": "quarkonia",
+  "title": "The Upsilon excited-state suppression follows the soft underlying event, not jets",
+  "claim": "At fixed PV_ndof and pT, events with at least one jet (pT>20 GeV, cleaned of the muons) have Y(2S)/Y(1S) and Y(3S)/Y(1S) higher by 4-9% while Y(3S)/Y(2S) is unchanged, and the fall with PV_ndof is the same with jets vetoed.",
+  "evidence": "Same sample as quarkonia-01. Double ratios (>=1 jet)/(0 jets) in 8 ndof x narrow pT cells: pT 8-11.5: 2S/1S 1.079+-0.008, 3S/1S 1.092+-0.013, 3S/2S 1.009+-0.014; pT 11.5-18: 1.062+-0.005, 1.078+-0.007, 1.015+-0.008; pT 18-28: 1.045+-0.006, 1.038+-0.007, 0.993+-0.008. Largest for away-side jets (1.087, 1.077, 1.053 for 2S/1S), smaller for transverse and toward jets (1.01-1.07). Jet-vetoed events, pT 10-15: 2S/1S last/first over ndof 26->144 = 0.704, 3S/1S 0.519; with a jet: 0.671, 0.513. Inclusive nJet trend is positive (+22%/+38%) but that is mostly the pT correlation.",
+  "significance": 2,
+  "evidence_score": 3,
+  "novelty": "Qualitatively matches the CMS 7 TeV sphericity result (jet-like events show little dependence), from memory. The observation that jets shift 1S against both excited states equally while leaving 3S/2S untouched is, to my knowledge, not published.",
+  "mundane_explanations": [
+   "jet tracks count in PV_ndof, so at fixed ndof a jet event has a quieter underlying event: predicts a rise in 3S/2S as well (about +4%), which is not seen",
+   "residual pT correlation inside the narrow pT bins: <pT> differs by 0.1 GeV, worth 0.3%",
+   "pileup jets: at pT>20 and |eta|<2.4 with ~20 vertices some contamination dilutes the effect",
+   "different production mix (e.g. chi_b feed-down fraction) in hard-recoil events"
+  ],
+  "next_test": "Replace PV_ndof by a transverse-region track count that excludes jet constituents (needs MiniAOD PF candidates) and test whether the jet dependence disappears.",
+  "artifacts": [
+   "campaigns/quarkonia/analyse_ups2.py",
+   "campaigns/quarkonia/ups2_results.json"
+  ],
+  "status": "recorded"
+ },
+ {
+  "id": "quarkonia-04",
+  "campaign": "quarkonia",
+  "title": "Prompt psi(2S)/J/psi falls with track activity at pT>21 GeV while the nonprompt ratio stays flat",
+  "claim": "For pT>21 GeV and |y|<1.2 at 13 TeV, the prompt-enriched psi(2S)/J/psi yield ratio decreases by about 10% between PV_ndof~27 and ~149, whereas the ratio for charmonia from b-hadron decays changes by at most a few percent.",
+  "evidence": "Charmonium_Run2016G+H, 67/69 files (97.4%), 129.8M events read (128.1M validated). J/psi from HLT_Dimuon20_Jpsi (7.94M fitted, m=3.0940 GeV, -0.09% scale), psi(2S) from HLT_Dimuon13_PsiPrime (383k fitted), both restricted to pT>21, |y|<1.2, soft ID, |dz|<0.1 cm; different triggers, so only the trend is used. Prompt-enriched (both muons |dxy|/sigma<2): slope -9.1+-0.9 % per 100 ndof (z=-10.5 statistical), last/first 0.898+-0.012; tighter (|dxy|/sigma<1): -8.3+-1.0 %. Nonprompt (a muon with |dxy|/sigma>5): -2.2+-1.1 %, last/first 0.966+-0.016. Prompt minus nonprompt slope: -6.9+-1.4 % per 100 ndof (4.9 sigma statistical). Point scatter about a straight line is larger than statistical (chi2 26/6 for prompt): scaling errors by 2.1 gives z about -5 for the prompt slope and 2.4 sigma for the prompt-nonprompt difference. Stable in pT bins (21-26: -8.6+-1.2; 26-34: -11.2+-1.7; >34: -12.4+-2.6), Run G vs H (-10.1+-1.3, -8.8+-1.2), free J/psi shape (-9.2+-0.9). Pileup control (vs PV_npvs): prompt last/first 1.008+-0.011, nonprompt 0.990+-0.014. <pT> rises 27.3->29.7 GeV with ndof, which by itself would raise the ratio by <1%.",
+  "significance": 3,
+  "evidence_score": 3,
+  "novelty": "LHCb (forward, low pT) reported a falling prompt and flat nonprompt psi(2S)/J/psi versus multiplicity in pp at 13 TeV, and ALICE has forward results (from memory, uncertain on references). I do not know of a mid-rapidity, pT>20 GeV measurement; CMS has not published one to my knowledge.",
+  "mundane_explanations": [
+   "prompt-enriched sample still contains nonprompt decays (no vertex lifetime in NanoAOD), which dilutes rather than creates the trend",
+   "J/psi fit quality is poor at this statistics (chi2/ndf 2-4 per bin): point-to-point systematic of order 1%",
+   "trigger prescale or efficiency drift between the two paths: would show versus pileup and run period, and does not",
+   "psi(2S)->J/psi pi pi feed-down adds two tracks to ~8% of prompt J/psi: shifts mean ndof by <1"
+  ],
+  "next_test": "Redo with a dimuon vertex and pseudo-proper decay length (MiniAOD) to separate prompt and nonprompt by a lifetime fit, and extend to lower pT with HLT_Dimuon8_PsiPrime_Barrel against a matched J/psi path.",
+  "artifacts": [
+   "campaigns/quarkonia/psi_ratio_vs_activity.png",
+   "campaigns/quarkonia/psi_candle.png",
+   "campaigns/quarkonia/analyse_psi.py",
+   "campaigns/quarkonia/psifit.py",
+   "campaigns/quarkonia/psi_results.json"
+  ],
+  "status": "flagged"
+ },
+ {
+  "id": "quarkonia-05",
+  "campaign": "quarkonia",
+  "title": "Apparent +8% rise of psi(2S)/J/psi with near-muon activity is isolation-cone geometry",
+  "claim": "The 8-9% higher psi(2S)/J/psi ratio in events with charged activity near the muons, at fixed PV_ndof and pT, is produced by the wider muon opening angle of the psi(2S) and not by physics.",
+  "evidence": "Double ratio (iso>0)/(iso=0) in ndof x pT cells: all 1.095+-0.009, prompt-enriched 1.079+-0.011, nonprompt 1.090+-0.024: the same in prompt and nonprompt. At pT~21-30 the two muon isolation cones (dR<0.3) overlap; the muon separation scales as 2m/pT (0.29 for J/psi, 0.35 for psi(2S) at 21 GeV), making the union of the cones 6.7% larger for psi(2S), which predicts a double ratio of about 1.07. For the Upsilon below 28 GeV the cones do not overlap and P(iso>0) varies only as pT^0.1, so quarkonia-02 is not affected.",
+  "significance": 1,
+  "evidence_score": 3,
+  "novelty": "Analysis pitfall, not a physics result: muon isolation sums are not comparable between resonances of different mass when the decay muons are closer than twice the cone size.",
+  "mundane_explanations": [
+   "cone-overlap geometry (accepted explanation)"
+  ],
+  "next_test": "Use a cone around the dimuon direction with a mass-independent area instead of per-muon isolation.",
+  "artifacts": [
+   "campaigns/quarkonia/analyse_psi.py",
+   "campaigns/quarkonia/psi_results.json",
+   "campaigns/quarkonia/analyse_ups4.py"
+  ],
+  "status": "refuted"
+ },
+ {
+  "id": "quarkonia-06",
+  "campaign": "quarkonia",
+  "title": "PV_ndof is a pileup-independent same-vertex activity proxy in NanoAOD",
+  "claim": "PV_ndof of the primary vertex measures the track activity of the hard collision independently of pileup, and quarkonium yield ratios do not depend on PV_npvs once PV_ndof and pT are fixed.",
+  "evidence": "In 14.7M Upsilon-trigger dimuons the correlation of PV_ndof with PV_npvs is -0.007. High/low pileup double ratios at fixed ndof and pT: Y(2S)/Y(1S) 1.013+-0.005, 1.003+-0.004, 0.996+-0.005 in three pT ranges; Y(3S)/Y(2S) 1.001+-0.009, 0.996+-0.006, 0.990+-0.008. SoftActivityJetNjets2 reproduces the ndof trend (last/first 0.80/0.67) while SoftActivityJetNjets5, SoftActivityJetHT and nJet do not (they follow the Upsilon pT instead). The muons from the same file have |dz|<0.1 cm to the PV in ~95% of events.",
+  "significance": 2,
+  "evidence_score": 4,
+  "novelty": "Practical note for open-data users; PV_ndof ~ 2 x sum of track weights - 3 is standard, but its use as a multiplicity axis in NanoAOD is not documented to my knowledge.",
+  "mundane_explanations": [
+   "vertex merging at high pileup would break this at higher luminosity than 2016 G-H"
+  ],
+  "next_test": "Calibrate PV_ndof against the reconstructed track count in MiniAOD for the same events.",
+  "artifacts": [
+   "campaigns/quarkonia/analyse_ups.py",
+   "campaigns/quarkonia/analyse_ups2.py",
+   "campaigns/quarkonia/ups_ratio_vs_activity.png"
+  ],
+  "status": "verified"
+ }
+]

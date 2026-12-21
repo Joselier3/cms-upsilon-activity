@@ -1,0 +1,6 @@
+cache/
+*.npz
+*.npy
+*.parquet
+*.log
+__pycache__/
