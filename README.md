@@ -24,6 +24,8 @@ Ratios are written R21 = Υ(2S)/Υ(1S), R31 = Υ(3S)/Υ(1S), R32 = Υ(3S)/Υ(2S)
 | 4 | At fixed multiplicity and momentum, R32 is about 4% lower when charged particles lie close to the decay muons. Present in every topology class and activity quartile. Cause not identified. | 0.957 ± 0.004, three independent determinations. Rotated-cone control 1.000 ± 0.004. | Reproduced. Could be mundane (feed-down, reconstruction) |
 | 5 | At fixed multiplicity and momentum, the ratios may be 5–8% lower in isotropic than in jet-like events. | 0.95 (R21), 0.925 (R31), verifier's best estimate. | **Indication only.** The first classifier failed a control and was replaced after seeing data; the size depends on binning and on how the proxy is built; no global significance |
 
+**Added 2026-12-21, a bias found after first publication.** The requirement that both muons come from the chosen primary vertex favours the heavier states when the Υ's own collision is quiet (their muons are harder, and the primary vertex is the one with the largest sum of track pT²). This makes the falls in findings 1 and 2 too steep below 15 GeV: slopes by about 13% at 8–9 GeV and 6% at 11–15 GeV, under 1% at 20–50 GeV; the all-momenta ratios in finding 1 become about 0.76 and 0.61 after correction; the track-count differences in finding 2 shrink by 7–12%. Findings 3 and 4 are unchanged in their conclusions (finding 4 moves by 0.002). The numbers in the table above are **not** corrected. This check was done by one agent and has not been independently re-derived. See [campaigns/dzcheck/REPORT.md](campaigns/dzcheck/REPORT.md).
+
 Where to read more:
 
 - Findings 1, 2, 3, 5: [campaigns/multidiff/REPORT.md](campaigns/multidiff/REPORT.md) and its check, [campaigns/multidiff/verify/VERDICT.md](campaigns/multidiff/verify/VERDICT.md). Tables in [campaigns/multidiff/tables/](campaigns/multidiff/tables/).
@@ -44,6 +46,7 @@ We cannot say whether the same explanation applies to the 7 TeV analysis. That a
 
 - **Multiplicity axis.** `PV_ndof` mapped to a count of reconstructed charged tracks (pT > 0.4 GeV, |η| < 2.4) on one file with particle-level information. Resolution 25–30%. No tracking-efficiency or particle-level correction. This flattens slopes.
 - **Yields, not cross sections.** No acceptance or efficiency correction. A toy puts the acceptance ratio between Υ(3S) and Υ(1S) at up to 1.13 at 8–9 GeV and 1.00 above 15 GeV. This biases intercepts and absolute slopes at low momentum, not relative slopes. Polarisation was not varied.
+- **Vertex requirement.** Both muons must lie within 0.1 cm of the primary vertex so that the track count belongs to the Υ's own collision. Only 55% of Υ(1S) pass at 8–10 GeV, 69% at 10–15 GeV, 89% at 15–35 GeV. The pass probability is slightly state-dependent at low activity, which biases slopes and intercepts below 15 GeV as described under Findings. The correction is a model, confirmed by the data to 20–40%. Not rechecked for finding 5, for the mean-momentum result or for charmonium.
 - **Momentum reach.** The trigger starts at 8 GeV. Most of the published effect is below that.
 - **Straight-line fits are poor below 15 GeV.** The dependence is convex, so a fitted slope depends on the fitted range by up to a factor of about four. Use the binned tables for comparisons.
 - **Event shape is a proxy.** Spearman correlation 0.84–0.86 with a track-based sphericity; about 40% migration between neighbouring classes.
@@ -70,6 +73,7 @@ Corrections are welcome through GitHub issues.
 | `campaigns/quarkonia/` | First pass: Υ and charmonium ratios versus activity |
 | `campaigns/lead02/` | Stress test of the local-activity effect (finding 4) |
 | `campaigns/multidiff/` | Multi-differential package (findings 1, 2, 3, 5) |
+| `campaigns/dzcheck/` | Check of the vertex requirement, added after first publication |
 | `campaigns/*/verify/` | Independent re-derivation of each campaign |
 | `forum/leads.jsonl`, `forum/verdicts.jsonl` | One record per claim and one per verification |
 
