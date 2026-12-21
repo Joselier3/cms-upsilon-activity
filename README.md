@@ -77,11 +77,36 @@ Corrections are welcome through GitHub issues.
 
 ## Reproducing
 
-Data: CMS Open Data, 2016 G and H, UL NanoAODv9, datasets MuOnia and Charmonium (portal records 30517–30532 and 30550–30565), validated runs from record 14220, and the particle-level MuOnia sample (record 31310). Read over `root://eospublic.cern.ch`.
+Data: the CMS Open Data listed under "Data used" below, read over `root://eospublic.cern.ch`.
 
 Software: Python with uproot, awkward, numpy, scipy, iminuit, matplotlib, pyarrow, xrootd and fsspec-xrootd.
 
 The scripts are the agents' working files, not a packaged pipeline. Intermediate skims (about 20 GB) are not included; `campaigns/quarkonia/skim.py` rebuilds the main one in a few hours on a desktop machine. Some scripts contain the placeholder `/path/to/project`; replace it with the location of this folder.
+
+## Data used
+
+All data are from the CMS Collaboration, released in 2024 on the [CERN Open Data portal](https://opendata.cern.ch) under the CC0 waiver. CMS asks that each dataset be cited by its DOI.
+
+Collision data (2016, 13 TeV, UL NanoAODv9):
+
+| Dataset | Portal record | DOI |
+|---|---|---|
+| `/MuOnia/Run2016G-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD` | [30527](https://opendata.cern.ch/record/30527) | [10.7483/OPENDATA.CMS.LJVC.UTM7](https://doi.org/10.7483/OPENDATA.CMS.LJVC.UTM7) |
+| `/MuOnia/Run2016H-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD` | [30560](https://opendata.cern.ch/record/30560) | [10.7483/OPENDATA.CMS.0UTR.A7KQ](https://doi.org/10.7483/OPENDATA.CMS.0UTR.A7KQ) |
+| `/Charmonium/Run2016G-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD` | [30519](https://opendata.cern.ch/record/30519) | [10.7483/OPENDATA.CMS.OAXV.2BRS](https://doi.org/10.7483/OPENDATA.CMS.OAXV.2BRS) |
+| `/Charmonium/Run2016H-UL2016_MiniAODv2_NanoAODv9-v1/NANOAOD` | [30552](https://opendata.cern.ch/record/30552) | [10.7483/OPENDATA.CMS.JIO5.7GB6](https://doi.org/10.7483/OPENDATA.CMS.JIO5.7GB6) |
+| MuOnia, Run2016G, NanoAOD with particle-flow candidates (used for the track-count calibration and the event-shape validation) | [31310](https://opendata.cern.ch/record/31310) | none listed on the portal |
+| Validated runs, `Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt` | [14220](https://opendata.cern.ch/record/14220) | none listed on the portal |
+
+Simulation (RunIISummer20UL16NanoAODv9), used only in the stress test of finding 4:
+
+| Dataset | Portal record | DOI |
+|---|---|---|
+| `Y2SToY1SPiPi_TuneCP5_13TeV-pythia8-evtgen` | [73734](https://opendata.cern.ch/record/73734) | [10.7483/OPENDATA.CMS.AINI.4PV2](https://doi.org/10.7483/OPENDATA.CMS.AINI.4PV2) |
+| `Y3SToY1SPiPi_TuneCP5_13TeV-pythia8-evtgen` | [73736](https://opendata.cern.ch/record/73736) | [10.7483/OPENDATA.CMS.XXSP.1AGJ](https://doi.org/10.7483/OPENDATA.CMS.XXSP.1AGJ) |
+| `ZToUpsilon1SGamma_TuneCP5_13TeV-amcatnloFXFX-pythia8` | [75550](https://opendata.cern.ch/record/75550) | [10.7483/OPENDATA.CMS.I08N.VVX4](https://doi.org/10.7483/OPENDATA.CMS.I08N.VVX4) |
+| `ZToUpsilon2SGamma_TuneCP5_13TeV-amcatnloFXFX-pythia8` | [75552](https://opendata.cern.ch/record/75552) | [10.7483/OPENDATA.CMS.IKVM.0KC3](https://doi.org/10.7483/OPENDATA.CMS.IKVM.0KC3) |
+| `ZToUpsilon3SGamma_TuneCP5_13TeV-amcatnloFXFX-pythia8` | [75554](https://opendata.cern.ch/record/75554) | [10.7483/OPENDATA.CMS.4RQZ.2ZLS](https://doi.org/10.7483/OPENDATA.CMS.4RQZ.2ZLS) |
 
 ## Method in brief
 
