@@ -4,6 +4,8 @@ CMS Open Data, 13 TeV, 2016 G+H, UL NanoAODv9 (MuOnia, Charmonium), validated ru
 Everything here is **detector level and uncorrected**: no tracking-efficiency correction, no acceptance or efficiency correction of the yields, no simulation.
 All numbers are ratios of fitted raw yields. Language: "consistent with", "excess", "deficit"; nothing here is a discovery claim.
 
+**Bias found 2026-12-21, after this report was written:** the vertex requirement (both muons within 0.1 cm of the primary vertex) makes the slopes and mean-activity differences below 15 GeV too steep: b21 and b31 by about 13% at 8-9 GeV and 6% at 11-15 GeV, under 1% at 20-50 GeV; intercepts at 8-9 GeV drop 5-7% after correction; the M3 differences shrink by 7-12%. The numbers and tables in this report are **not** corrected. No qualitative conclusion changes. Details and corrected headline values: `../dzcheck/REPORT.md`.
+
 **Revised 2026-12-21 after independent verification** (`verify/VERDICT.md`). Five items were reproduced with code written from scratch (M1, M2, M3, M5, M7), M4 partially, M6 was not checked. Changes made here: the M4 (ii) effect size (smaller in the verifier's hands), the M1 statement about the muons, the M3 systematic, and four comparisons with published results. The text as first written is kept in `REPORT_before_verification.md`.
 
 Nominal definitions (written down before any ratio was looked at):
